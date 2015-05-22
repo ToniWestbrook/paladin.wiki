@@ -1,5 +1,5 @@
 **Research, Design, Development**
-*******
+-----
 - [ ] Research reference set used by PhyloSift, clone environment in PALADIN
 - [ ] Post-processing functionality (SAM translation and embedding protein info)
 - [ ] Add command arguments for new parameters (ORF related)
