@@ -1,6 +1,7 @@
 ## Navigate Wiki ##
 
 [Home](https://github.com/twestbrookunh/paladin/wiki)
+
 [Pending Tasks](https://github.com/twestbrookunh/paladin/wiki/Pending-Tasks)
 
 ## Knowledgebase ##
