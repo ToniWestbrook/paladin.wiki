@@ -5,3 +5,6 @@ PALADIN currently only supports single-end reads, and BWA-MEM based alignment. I
 
 #### Communication ####
 [Pending Tasks](https://github.com/twestbrookunh/paladin/wiki/Pending-Tasks)
+
+#### Paper ####
+[Authorea](https://www.authorea.com/users/8514/articles/39823/_show_article)
