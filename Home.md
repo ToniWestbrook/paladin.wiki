@@ -3,8 +3,5 @@ PALADIN is a protein sequence alignment tool based on the BWA source. Like BWA, 
 
 PALADIN currently only supports single-end reads, and BWA-MEM based alignment. It makes use of many BWA parameters and is therefore compatible with many of its command line arguments.
 
-#### Communication ####
-[Pending Tasks](https://github.com/twestbrookunh/paladin/wiki/Pending-Tasks)
-
 #### Paper ####
 [Authorea](https://www.authorea.com/users/8514/articles/39823/_show_article)
