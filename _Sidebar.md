@@ -1,4 +1,4 @@
-## Navigate Wiki ##
+## Wiki Navigation ##
 
 [Home](https://github.com/twestbrookunh/paladin/wiki)
 
