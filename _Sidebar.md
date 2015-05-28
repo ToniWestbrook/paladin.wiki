@@ -4,6 +4,8 @@
 
 [Pending Tasks](https://github.com/twestbrookunh/paladin/wiki/Pending-Tasks)
 
+[Discussion Items](https://github.com/twestbrookunh/paladin/wiki/Discussion-Items)
+
 ## Knowledgebase ##
 [Removed BWA Functionality](https://github.com/twestbrookunh/paladin/wiki/Removed-BWA-Functionality)
 
