@@ -21,5 +21,12 @@ To accomplish this, our target reference database will be UniProt.  This present
 
 3.  We will also want to remove (if present) our source genomes from which we generated our reads from the UniProt references (both protein and DNA) while testing.  We know these sections will align extremely well since they are identical (sans the simulated read errors), and we want to reduce this bias. We may want to experiment by extending this out to also exclude up to certain similiar species for the same reason - to be determined empirically.
 
+After this step (impelementing fixes/additional functionality to PALADIN and compiling this nucleotide reference and testing), we'll need to actual look at how well PALADIN is matching genes in the UniProt database.  For those that don't directly match, we'll want to use Gene Ontology information associated with each UniProt entry to determine how closely and how they matched for GO domain/attribute.  There are a number of ways of directions we could go with analysis at this point - to revisit when closer.  
 
-After this step (impelementing fixes/additional functionality to PALADIN and compiling this nucleotide reference and testing), we'll need to actual look at how well PALADIN is matching genes in the UniProt database.  For those that don't directly match, we'll want to use Gene Ontology information associated with each UniProt entry to determine how closely and how they matched for GO domain/attribute.  There is 
+Also, additional items to be implemented in PALADIN (To-Do list has been updated with these - some new, some existing):
+
+1.  Fixes to multi-frame alignment mentioned above.
+2.  Functionality to directly specify protein database instead of FASTA/GFF during the index phase. If protein reference directly given, CDS parsing stage and .PRO generation will be skipped.  Lack of .PRO file will also indicate to alignment phase that original sequence is AA
+3.  Command line argument to indicate BAM generation instead of SAM
+4.  Command line argument to generate a gene or GO oriented output instead of alignment data
+5.  Re-alignment from protein to nucleotide in SAM/BAM.  May not be used often, but easy to implement and potentially useful.
