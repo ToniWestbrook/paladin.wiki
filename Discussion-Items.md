@@ -1,4 +1,4 @@
-### For 5/28/15 ###
+#### 05/28/15 - Questions ####
 
 1: BLAST improvements like RAPSearch (and LAST?) improve orders-of-magnitude on BLAST speeds - is PALADIN still novel enough?  (See Gittir conversation).  Should we incorporate any of these elements in, like a reduced amino acid set?
 
@@ -8,7 +8,8 @@ Because of this, my thought is to instead move the process of encoding across mu
 
 Additionally, the efficiency may actually be helped, and memory usage will be 6 times less, as currently I'm always translating and indexing all 6 frames of each CDS during the index (and hence during the MEM process it has 6 times more BWT and SA to traverse).  The read process will only translate when necessary, and the BWT/SA space will be 6 times smaller, so overall it should be faster. 
 
-**Discussed:**
+#### 05/28/15 - Discussed ####
+
 In response to items above - PALADIN is still novel as RAPSearch and associated tools are BLAST based, and slower.  Changes to protein generation algorithm will be implemented as discussed above.
 
 Focus of project was reiterated - we want to ensure our message for the paper (and development direction of PALADIN) is oriented toward quick metagenomic alignment for the purpose of discovering effective functionality (genes and associated metabolic pathways - both specific and GO-based groupings) - and not for taxonomic identification and classification (though PALADIN could be used in many ways (even unpredicted) other than our primary goal, including this).  
