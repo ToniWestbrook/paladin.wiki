@@ -1,5 +1,5 @@
-**For 5/28/15**:
-[test](#test)
+### For 5/28/15 ###
+
 1: BLAST improvements like RAPSearch (and LAST?) improve orders-of-magnitude on BLAST speeds - is PALADIN still novel enough?  (See Gittir conversation).  Should we incorporate any of these elements in, like a reduced amino acid set?
 
 2: Currently, PALADIN accounts for the issue of not always choosing the proper frame during ORF detection (i.e. when the stop codon is outside the read) by indexing the reference in all six frames for each CDS entry, - the effect of this is regardless of what frame the codons of the read get translated to AA in, that AA sequence will map to one of the 6 reference entries.  However, a primary metagenomic goal is to be able to align reads against a protein reference database, like UniProt.  These databases are typically distributed as protein sequences (by design or necessity) and not the corresponding nucleotide transcripts, and therefor a frameshifted reference cannot be created (due to the inherent ambiguity of the original codons for any two contiguous amino acids).  When I did the testing in the past, I didn't account for this when using a protein database that was created in just 1 frame, and sometimes the alignments would work really well (if the ORFs happened to be in the correct frames for that read set), and other times they would be awful.  When I aligned against the metagenomic readset last night, overall it did badly, as more were misaligned.
