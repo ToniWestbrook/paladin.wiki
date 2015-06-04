@@ -57,10 +57,16 @@ And tried these 10 different algorithms (descriptions a little cryptic, will exp
 
 It came down to being a tradeoff between the three metrics, 1 will always be worse than the other three.
 
-More importantly though, I realized after doing some research into codon frequencies and ORF statistics (especially with overlapping ORFs on the antisense string and false positive ORFs in short sequences):
+More importantly though, I realized after doing some research into codon frequencies and ORF statistics (especially with overlapping ORFs on the antisense strand and erroneous ORFs in short sequences):
 
 http://www.ncbi.nlm.nih.gov/pubmed/9544406  
 http://www.ncbi.nlm.nih.gov/pubmed/8208617  
 http://www.ncbi.nlm.nih.gov/pubmed/9266684  
 
-That even 250 bp reads are still too short to accurately filter out false-positive ORFs - many sequences have 3-4 frames that are open across 250 bp. Because of this, detected ORFs will often be on the wrong frame or even in an intragenic region.  Editing...
+That even 250 bp reads are still too short to accurately filter out erroneous ORFs that exist due to codon bias in CDS - many read sequences have 3-4 frames that are open, even at 250 bp length. Because of this, detected ORFs will often be on the wrong frame or even in an intragenic region. This causes different issues for each method.
+
+While the end result of this means anything less than all 6 frames encoded (either during indexing or during ORF detection) involved will always lead to fewer reads mapped, the number of mapped reads isn't reflective on how many genes are mapped.  Even in scenarios where only 20% of reads are mapped, almost 100% of genes are still mapped and found.  There are enough in-frame, correct ORFs detected to map to the genes.  I am guessing the exact relationship between reads mapped and genes mapped will depend on the coverage levels of the particular genome in the metagenomic sample, combined with the particular codon bias that species has.
+
+Given this, depending on what an individual's goals are (either gene detection, or read alignment at the protein level), we can tune the algorithm one of two ways.  Out of the 10 algorithms, 3 of them represent the best of each evaluation metric, and the user can choose which one they want to use depending on their needs.
+
+I think the actual numbers will demonstrate what is described above a lot better - we can discuss tomorrow.  
