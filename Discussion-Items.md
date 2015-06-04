@@ -43,25 +43,17 @@ Moving the process to when ORFs are encoded into protein strings proved to be di
 3.  Reads mapped
 
 And tried these 10 different algorithms (descriptions a little cryptic, will explain in person):
-1	Reference 6 frames, first full ORF per read seq, SE
 
-2	Reference correct frame, first full ORF across 6 frames per read seq, filtered, SE
-
-3	Reference correct frame, first full ORF, SE
-
-4	Reference correct frame, all full ORFs per read seq, filtered, SE
-
-5	Reference correct frame, all full ORFs per read seq allowing 1 stop, filtered, SE
-
-6	Reference correct frame, best ORF by stats (best triplet) per read seq, SE
-
-7	Reference correct frame, best ORF by stats (best triplet) (>33%) per read seq , SE
-
-8	Reference correct frame, best ORF by stats (GC) (>33%), SE
-
-9	Reference correct frame, all full ORFs per read seq, filtered, PE (PEAR), min 400nt
-
-10	Reference correct frame, all full ORFs per read seq, filtered, PE (Hint)
+1	Reference 6 frames, first full ORF per read seq, SE  
+2	Reference correct frame, first full ORF across 6 frames per read seq, filtered, SE  
+3	Reference correct frame, first full ORF, SE  
+4	Reference correct frame, all full ORFs per read seq, filtered, SE  
+5	Reference correct frame, all full ORFs per read seq allowing 1 stop, filtered, SE  
+6	Reference correct frame, best ORF by stats (best triplet) per read seq, SE  
+7	Reference correct frame, best ORF by stats (best triplet) (>33%) per read seq , SE  
+8	Reference correct frame, best ORF by stats (GC) (>33%), SE  
+9	Reference correct frame, all full ORFs per read seq, filtered, PE (PEAR), min 400nt  
+10	Reference correct frame, all full ORFs per read seq, filtered, PE (Hint)  
 
 It came down to being a tradeoff between the three metrics, 1 will always be worse than the other three.
 
