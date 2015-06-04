@@ -1,4 +1,4 @@
-#### 05/28/15 - Questions ####
+#### 05/28/15 - To Discuss ####
 
 1: BLAST improvements like RAPSearch (and LAST?) improve orders-of-magnitude on BLAST speeds - is PALADIN still novel enough?  (See Gittir conversation).  Should we incorporate any of these elements in, like a reduced amino acid set?
 
@@ -31,3 +31,35 @@ Also, additional items to be implemented in PALADIN (To-Do list has been updated
 3.  Command line argument to indicate BAM generation instead of SAM
 4.  Command line argument to generate a gene or GO oriented output instead of alignment data
 5.  Re-alignment from protein to nucleotide in SAM/BAM.  May not be used often, but easy to implement and potentially useful.
+
+#### 06/04/15 - To Discuss ####
+
+To review, one major implementation item was to move the encoding of codons to AA across each read frame (to allow false-positive ORF detected AA sequences to match) from the index process to the alignment ORF generation process.  This was necessary if we wanted to allow direct use of a protein database as a reference, such as UniProt - as we wouldn't be able to encode AA sequences from all six frames of a database already in AA format.  
+
+Moving the process to when ORFs are encoded into protein strings proved to be difficult for many reasons which we can discuss during our meeting (I have an extensive excel spreadsheet with results and reasons for each result).  However, long story short, I implemented 10 different algorithms to test out how effective paladin was.  I used 3 overview metrics to judge effectiveness:
+
+1.  If the original nucleotide sequence was required for the reference, or if a protein database could be used
+2.  Speed (alignment time in CPU seconds)
+3.  Reads mapped
+
+And tried these 10 different algorithms (descriptions a little cryptic, will explain in person):
+1	Reference 6 frames, first full ORF per read seq, SE
+2	Reference correct frame, first full ORF across 6 frames per read seq, filtered, SE
+3	Reference correct frame, first full ORF, SE
+4	Reference correct frame, all full ORFs per read seq, filtered, SE
+5	Reference correct frame, all full ORFs per read seq allowing 1 stop, filtered, SE
+6	Reference correct frame, best ORF by stats (best triplet) per read seq, SE
+7	Reference correct frame, best ORF by stats (best triplet) (>33%) per read seq , SE
+8	Reference correct frame, best ORF by stats (GC) (>33%), SE
+9	Reference correct frame, all full ORFs per read seq, filtered, PE (PEAR), min 400nt
+10	Reference correct frame, all full ORFs per read seq, filtered, PE (Hint)
+
+It came down to being a tradeoff between the three metrics, 1 will always be worse than the other three.
+
+More importantly though, I realized after doing some research into codon frequencies and ORF statistics (especially with overlapping ORFs on the antisense string and false positive ORFs in short sequences):
+
+http://www.ncbi.nlm.nih.gov/pubmed/9544406
+http://www.ncbi.nlm.nih.gov/pubmed/8208617
+http://www.ncbi.nlm.nih.gov/pubmed/9266684
+
+That even 250 bp reads are still too short to accurately filter out false-positive ORFs - many sequences have 3-4 frames that are open across 250 bp. Because of this, detected ORFs will often be on the wrong frame or even in an intragenic region.  Editing...
