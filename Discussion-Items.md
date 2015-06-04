@@ -44,14 +44,23 @@ Moving the process to when ORFs are encoded into protein strings proved to be di
 
 And tried these 10 different algorithms (descriptions a little cryptic, will explain in person):
 1	Reference 6 frames, first full ORF per read seq, SE
+
 2	Reference correct frame, first full ORF across 6 frames per read seq, filtered, SE
+
 3	Reference correct frame, first full ORF, SE
+
 4	Reference correct frame, all full ORFs per read seq, filtered, SE
+
 5	Reference correct frame, all full ORFs per read seq allowing 1 stop, filtered, SE
+
 6	Reference correct frame, best ORF by stats (best triplet) per read seq, SE
+
 7	Reference correct frame, best ORF by stats (best triplet) (>33%) per read seq , SE
+
 8	Reference correct frame, best ORF by stats (GC) (>33%), SE
+
 9	Reference correct frame, all full ORFs per read seq, filtered, PE (PEAR), min 400nt
+
 10	Reference correct frame, all full ORFs per read seq, filtered, PE (Hint)
 
 It came down to being a tradeoff between the three metrics, 1 will always be worse than the other three.
@@ -59,7 +68,9 @@ It came down to being a tradeoff between the three metrics, 1 will always be wor
 More importantly though, I realized after doing some research into codon frequencies and ORF statistics (especially with overlapping ORFs on the antisense string and false positive ORFs in short sequences):
 
 http://www.ncbi.nlm.nih.gov/pubmed/9544406
+
 http://www.ncbi.nlm.nih.gov/pubmed/8208617
+
 http://www.ncbi.nlm.nih.gov/pubmed/9266684
 
 That even 250 bp reads are still too short to accurately filter out false-positive ORFs - many sequences have 3-4 frames that are open across 250 bp. Because of this, detected ORFs will often be on the wrong frame or even in an intragenic region.  Editing...
