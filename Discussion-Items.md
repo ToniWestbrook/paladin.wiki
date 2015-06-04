@@ -67,8 +67,8 @@ It came down to being a tradeoff between the three metrics, 1 will always be wor
 
 More importantly though, I realized after doing some research into codon frequencies and ORF statistics (especially with overlapping ORFs on the antisense string and false positive ORFs in short sequences):
 
-http://www.ncbi.nlm.nih.gov/pubmed/9544406
-http://www.ncbi.nlm.nih.gov/pubmed/8208617
-http://www.ncbi.nlm.nih.gov/pubmed/9266684
+http://www.ncbi.nlm.nih.gov/pubmed/9544406  
+http://www.ncbi.nlm.nih.gov/pubmed/8208617  
+http://www.ncbi.nlm.nih.gov/pubmed/9266684  
 
 That even 250 bp reads are still too short to accurately filter out false-positive ORFs - many sequences have 3-4 frames that are open across 250 bp. Because of this, detected ORFs will often be on the wrong frame or even in an intragenic region.  Editing...
