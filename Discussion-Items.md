@@ -70,3 +70,11 @@ While the end result of this means anything less than all 6 frames encoded (eith
 Given this, depending on what an individual's goals are (either gene detection, or read alignment at the protein level), we can tune the algorithm one of two ways.  Out of the 10 algorithms, 3 of them represent the best of each evaluation metric, and the user can choose which one they want to use depending on their needs.
 
 I think the actual numbers will demonstrate what is described above a lot better - we can discuss tomorrow.  
+
+#### 06/04/15 - Discussed ####
+
+Most of the session was spent reviewing statistics from the trial runs of the 10 different algorithm variants mentioned above.  A few highlights past this though:
+
+1.  As seen on the Excel sheet, algorithm 1, 2, and 3 represent the extreme end of each metric (requiring nucleotide sequence for index, speed, and read-mapping accuracy).  It's likely we'll program paladin to allow selection of one of these algorithm types depending on the user's needs.  Dan also suggested a multi-pass/pipeline approach in which variants can be combined in a filtering manner to reduce input domain - thereby speeding up a normally slower algorithm.  Essentially, we'd be combining algorithms to even out the extremes of each metric.  Instead of being 100 speed, 50 accuracy, we'd be 75 speed, 75 accuracy (abstractly speaking).  This approach will be another option in paladin.
+
+EDITING...
