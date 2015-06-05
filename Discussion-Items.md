@@ -73,7 +73,7 @@ I think the actual numbers will demonstrate what is described above a lot better
 
 #### 06/04/15 - Discussed ####
 
-Most of the session was spent reviewing statistics from the trial runs of the 10 different algorithm variants mentioned above.  A few highlights past this though:
+Most of the session was spent reviewing statistics from the trial runs of the 10 different algorithm variants mentioned above.  A few highlights though:
 
 1.  As seen on the Excel sheet, algorithm 1, 2, and 3 represent the extreme end of each metric (a. requiring nucleotide sequence for index, b. speed, and c. read-mapping accuracy).  It's likely we'll program paladin to allow selection of one of these algorithm types at runtime depending on the user's needs (e.g. if they're more gene finding oriented, or read alignment oriented).  Dan also suggested a multi-pass/pipeline approach in which variants can be combined in a filtering manner to reduce input domain of latter stages in the pipeline - thereby speeding up the normally slower algorithm.  Essentially, we'd be combining algorithms to even out the extremes of each metric.  E.g. (abstractly speaking) if algorithm is 100 speed, 50 readmapping, and the other was 50 speed, 100 readmapping, pipelined could result in an overall 75 speed 75 readmapping (or perhaps better)  This approach will be another runtime option in paladin.
 
