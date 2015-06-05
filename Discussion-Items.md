@@ -85,7 +85,7 @@ Most of the session was spent reviewing statistics from the trial runs of the 10
 
 5.  Another item we had talked about the previous week that came up again - now that Jordan has been able to mine and compile 97% of the corresponding nucleotide sequences for the protein sequences of the UniProt database (which is the upper limit as documented by UniProt themselves - 3-4% of the proteins were obtained in some other manner - maybe mass spec), we can do two things:  1)  Run the metagenome test on the Excel spreadsheet for algorithm variant #1, which requires of the original nucleotide sequence.  2) Run the BWA and Novo tests, which will be important comparison points for the paper.  However, before we do this, we probably want to have two versions of the UniProt nucleotide database - the version we have right now, and a version with any genes pulled out that originate from our 6 original references (A. avenae, E. coli, etc), since having the exact protein sequences in the reference will bias the results.  Jordan, since you have the infrastructure and scripts setup for most of this already, do you have time to take on this task?
 
-6.  Additionally, we want to basically do all the tests we've done so far with our real metagenomic reads.  
+6.  Additionally, we want to basically do all the tests we've done/will do with our real metagenomic reads.  
 
 7.  Dependent that no further major gotchas are found in any of the testing, we can start back into finalizing paladin and polishing the code.  Right now there are essentially 10 versions of it, so these need to be condensed with command-line arguments.  (plus adding in any refinement features as mentioned in item #2 above)
 
