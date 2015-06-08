@@ -1,5 +1,6 @@
 ####Research, Design, Development####
-- [ ] 
+- [ ] For each major algorithm variant that we will use, create a command line argument to select it and set appropriate options.  Part of this will be detection of single vs multi frame protein translation in the reference index during the alignment phase and adjusting functionality accordingly (including for Post-processing, see below)
+- [ ] Fix intentional memory leak issue in the getSequenceORF function.  
 - [ ] Post-processing functionality (SAM translation, embedding protein info, BAM generation, output options)
 - [ ] Add command arguments for indexing a protein reference
 - [ ] Options refinement (remove BWA options not usable/relevant to PALADIN, ensure argument checking works with new PALADIN related options
@@ -13,13 +14,13 @@
 
 
 ####Testing and Verification####
+- [ ] Complete test of algorithm variant 1 on the generated metagenome reads
 - [ ] Complete tests on stop codon frequency frame order method of ORF detection hinting
 - [ ] Complete tests on GC content vs wobble position method of ORF detection hinting
-- [ ] Retest seed, ORF filter length, and BLAST comparison with new algorithm
-- [ ] Test with metagenomic read
 - [ ] Test with 150 sized reads
 - [ ] Verify alignment of mapped reads, develop error measure, look for patterns/recurring issues in misalignment
 
+- [X] Test variant 2 and 3 completed with generated metagenome reads
 - [X] Initial test of ORF detection strategies (See initial list [here](https://github.com/twestbrookunh/paladin/wiki/Discussion-Items#060415---to-discuss))
 
 ####Paper####
