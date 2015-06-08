@@ -1,6 +1,7 @@
 ####Research, Design, Development####
 - [ ] Incorporate ORF detection hinting depending on results obtained below
 - [ ] For each major algorithm variant that we will use, create a command line argument to select it and set appropriate options.  Part of this will be detection of single vs multi frame protein translation in the reference index during the alignment phase and adjusting functionality accordingly (including for Post-processing, see below)
+- [ ] Create second version of UniProt nucleotide database with the references removed for our 6 MCBS913 species
 - [ ] Fix intentional memory leak issue in the getSequenceORF function.  
 - [ ] Post-processing functionality (SAM translation, embedding protein info, BAM generation, output options)
 - [ ] Options refinement (remove BWA options not usable/relevant to PALADIN, ensure argument checking works with new PALADIN related options
