@@ -1,13 +1,14 @@
 ####Research, Design, Development####
-- [ ] Fix >2GB indexing issue (inherent to BWA), necessary for UniProt nucleotide testing
+
 - [ ] Incorporate ORF detection hinting depending on results obtained below
 - [ ] For each major algorithm variant that we will use, create a command line argument to select it and set appropriate options.  Part of this will be detection of single vs multi frame protein translation in the reference index during the alignment phase and adjusting functionality accordingly (including for Post-processing, see below)
-- [ ] Create second version of UniProt nucleotide database with the references removed for our 6 MCBS913 species
 - [ ] Fix intentional memory leak issue in the getSequenceORF function.  
 - [ ] Post-processing functionality (SAM translation, embedding protein info, BAM generation, output options)
 - [ ] Options refinement (remove BWA options not usable/relevant to PALADIN, ensure argument checking works with new PALADIN related options
 - [ ] Code cleanup
 
+- [X] Create second version of UniProt nucleotide database with the references removed for our 6 MCBS913 species (6/9/15)
+- [X] Fix >2GB indexing issue (inherent to BWA), necessary for UniProt nucleotide testing (6/10/15)
 - [X] Memory leak in sequence header name parsing issue (causing huge amounts of memory to be used)
 - [X] Build nucleotide sequence database for each corresponding protein sequence in the UniProt database (for the 95% where possible)
 - [X] Move multi-frame protein translation from indexing to alignment - then choose best alignments during SAM output
@@ -16,13 +17,16 @@
 
 
 ####Testing and Verification####
-- [ ] Complete test of algorithm variant 1 on the generated metagenome reads
+
+- [ ] Run all generated metagenome reads tests again using the filtered UniProt database
 - [ ] Complete tests on stop codon frequency frame order method of ORF detection hinting
 - [ ] Complete tests on GC content vs wobble position method of ORF detection hinting
-- [ ] After incorporating any hinting functionality from tests above, retest all algorithm variants on the real metagenomic reads
+- [ ] After incorporating any hinting functionality from tests above, retest all algorithm variants on the real metagenomic reads (with full UniProt DB)
+- [ ] Run both generated metagenome and real metagenomic reads against UniProt using BWA and Degenerate Novo
 - [ ] Test with 150 sized reads
 - [ ] Verify alignment of mapped reads, develop error measure, look for patterns/recurring issues in misalignment (This is partially done, but needs more examining)
 
+- [X] Complete test of algorithm variant 1 on the generated metagenome reads (9/10/15)
 - [X] Run stop codon frequency stats (counts, frame order) on UniProt, MCBS913 species, and Acidovorax
 - [X] Test variant 2 and 3 completed with generated metagenome reads
 - [X] Initial test of ORF detection strategies (See initial list [here](https://github.com/twestbrookunh/paladin/wiki/Discussion-Items#060415---to-discuss))
