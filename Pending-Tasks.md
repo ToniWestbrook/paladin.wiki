@@ -18,7 +18,7 @@
 
 ####Testing and Verification####
 
-- [ ] Run all generated metagenome reads tests again using the filtered UniProt database
+- [ ] Run all generated metagenome reads tests again using the filtered UniProt database (IN PROGRESS)
 - [ ] Complete tests on stop codon frequency frame order method of ORF detection hinting
 - [ ] Complete tests on GC content vs wobble position method of ORF detection hinting
 - [ ] After incorporating any hinting functionality from tests above, retest all algorithm variants on the real metagenomic reads (with full UniProt DB)
