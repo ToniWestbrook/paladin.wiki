@@ -6,6 +6,7 @@
 - [ ] Post-processing functionality (SAM translation, embedding protein info, BAM generation, output options)
 - [ ] Options refinement (remove BWA options not usable/relevant to PALADIN, ensure argument checking works with new PALADIN related options
 - [ ] Code cleanup  
+  
 
 - [X] Create script to generate a mapping between UniProt/RefSeq IDs and CDS entry for mapped reads (for use in GO work) (6/16/15)
 - [X] Create second version of UniProt nucleotide database with the references removed for our 6 MCBS913 species (6/9/15)
