@@ -18,8 +18,8 @@
 
 
 ####Testing and Verification####
-- [ ] Test specific stop codons frequency ordering vs GC content (similar to test below) to see if specific stops differ from overall pattern
 - [ ] Run both generated metagenome and real metagenomic reads against UniProt using BWA and Degenerate Novo (IN PROGRESS)
+- [ ] Test specific stop codons frequency ordering vs GC content (similar to test below) to see if specific stops differ from overall pattern
 - [ ] After incorporating any hinting functionality from tests above, retest all algorithm variants on the real metagenomic reads (with full UniProt DB)
 - [ ] Test with 150 sized reads
 - [ ] Verify alignment of mapped reads, develop error measure, look for patterns/recurring issues in misalignment (This is partially done, but needs more examining)
