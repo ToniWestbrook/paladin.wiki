@@ -18,16 +18,15 @@
 
 
 ####Testing and Verification####
-
-- [ ] Run all generated metagenome reads tests again using the filtered UniProt database (IN PROGRESS)
+- [ ] Test specific stop codons frequency ordering vs GC content (similar to test below) to see if specific stops differ from overall pattern
+- [ ] Run both generated metagenome and real metagenomic reads against UniProt using BWA and Degenerate Novo (IN PROGRESS)
 - [ ] After incorporating any hinting functionality from tests above, retest all algorithm variants on the real metagenomic reads (with full UniProt DB)
-- [ ] Run both generated metagenome and real metagenomic reads against UniProt using BWA and Degenerate Novo
 - [ ] Test with 150 sized reads
 - [ ] Verify alignment of mapped reads, develop error measure, look for patterns/recurring issues in misalignment (This is partially done, but needs more examining)
 
-
 - [X] Complete tests on GC content vs stop codon frequency frame order (6/17/15)
 - [X] Complete tests on stop codon frequency frame order  (6/14/15)
+- [X] Run all generated metagenome reads tests again using the filtered UniProt database (6/11/15)
 - [X] Complete test of algorithm variant 1 on the generated metagenome reads (6/10/15)
 - [X] Run stop codon frequency stats (counts, frame order) on UniProt, MCBS913 species, and Acidovorax
 - [X] Test variant 2 and 3 completed with generated metagenome reads
