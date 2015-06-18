@@ -89,7 +89,8 @@ ________________________________________
 
 Via PALADIN variant 1, index all 6 frames for the combined MCBS913 dataset, as well as the UniProt DB.  The frame number is used as the first character in each sequence header of each AA sequence, with 0 being the correctly aligned read frame for the protein in question.  Then the number of frames with no hidden stop codons are counted
 
-Instructions
+Instructions  
+
 1. Run a PALADIN index using the all 6 frame index variant
 2. Run ~/repos/paladin/Scripts/countNoHiddenStop.py file.pro startLength, endLength, stepLength
 3. Redirect to CSV file, will contain column headings
@@ -105,7 +106,8 @@ ________________________________________
 
 Via PALADIN variant 1, index all 6 frames for the combined MCBS913 dataset, as well as the UniProt DB.  The frame number is used as the first character in each sequence header of each AA sequence, with 0 being the correctly aligned read frame for the protein in question.  Then the likelihood of stop codons per frame is reported in a matrix view
 
-Instructions
+Instructions  
+
 1. Run a PALADIN index using the all 6 frame index variant
 2. Run ~/repos/paladin/Scripts/stopLikelihoodCounts.py file.pro
 3. Redirect to CSV file
@@ -121,7 +123,8 @@ ________________________________________
 
 Via PALADIN variant 1, index all 6 frames of the UniProt DB.  The frame number is used as the first character in each sequence header of each AA sequence, with 0 being the correctly aligned read frame for the protein in question.  The GC content is used as the second filed in the sequence header.  Then the likelihood of stop codons per GC content is reported in a matrix view
 
-Instructions
+Instructions  
+
 1. Run a PALADIN index using the all 6 frame index variant and testing index protein generation function
 2. Run ~/repos/paladin/Scripts/stopLikelihoodCountsGC.py file.pro Order
 3. Redirect to CSV file
@@ -137,7 +140,8 @@ ________________________________________
 
 All alignment tests are run with the same general steps
 
-Instructions
+Instructions  
+
 1. Run a PALADIN index using the appropriate variant
 2. Run alignment using the appropriate variant, redirected into SAM file
 3. Convert SAM to BAM
@@ -148,7 +152,7 @@ Instructions
 8. Repeat for 1-7 for additional seed sizes or different references
 
 Notes
-The results of these tests can be found in "PALADIN Test Stats.xlsx"
+The results of these tests can be found in "PALADIN Test Stats.xlsx"  
 
 1. Align1 - PALADIN variant 1, MCBS913 metagenome reads, UniProt DB (full and filtered), seed length 9 and 11
 2. Align2 - PALADIN variant 2, MCBS913 metagenome reads, UniProt DB (full and filtered), seed length 9 and 11
