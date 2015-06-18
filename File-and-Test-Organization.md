@@ -58,6 +58,7 @@ ________________________________________
 Testing the relationship between read mapped percentages and minimum ORF length filtering.  NOTE - this test is likely deprecated with new algorithm variants.  
 
 Instructions  
+  
 1. genIndices.sh will index all references. 
 2. alignOrfs.sh will run the testing for all single genome read sets (1-3 below)
 3. alignMetagenome.sh will run the testing for metagenome read (4 below)
