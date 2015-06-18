@@ -85,69 +85,71 @@ Each subdirectory under the root directory is a numeral identifying the read set
 ________________________________________
 **Root:** brain:~/local_projects/paladin/test-no_hidden_stop_count
 
-Description
+**Description** 
+
 Via PALADIN variant 1, index all 6 frames for the combined MCBS913 dataset, as well as the UniProt DB.  The frame number is used as the first character in each sequence header of each AA sequence, with 0 being the correctly aligned read frame for the protein in question.  Then the number of frames with no hidden stop codons are counted
 
 Instructions
-1.	Run a PALADIN index using the all 6 frame index variant
-2.	Run ~/repos/paladin/Scripts/countNoHiddenStop.py file.pro startLength, endLength, stepLength
-3.	Redirect to CSV file, will contain column headings
+1. Run a PALADIN index using the all 6 frame index variant
+2. Run ~/repos/paladin/Scripts/countNoHiddenStop.py file.pro startLength, endLength, stepLength
+3. Redirect to CSV file, will contain column headings
 
 Notes
 The results of this test can be found in "No Hidden Stop Counts.xlsx"
 
-
-Order of Likelihood of Stop Codons by Frame 
+####Order of Likelihood of Stop Codons by Frame####
 ________________________________________
-Root: brain:~/local_projects/paladin/test-stop_likelihood
+**Root:** brain:~/local_projects/paladin/test-stop_likelihood
 
-Description
+**Description** 
+
 Via PALADIN variant 1, index all 6 frames for the combined MCBS913 dataset, as well as the UniProt DB.  The frame number is used as the first character in each sequence header of each AA sequence, with 0 being the correctly aligned read frame for the protein in question.  Then the likelihood of stop codons per frame is reported in a matrix view
 
 Instructions
-1.	Run a PALADIN index using the all 6 frame index variant
-2.	Run ~/repos/paladin/Scripts/stopLikelihoodCounts.py file.pro
-3.	Redirect to CSV file
+1. Run a PALADIN index using the all 6 frame index variant
+2. Run ~/repos/paladin/Scripts/stopLikelihoodCounts.py file.pro
+3. Redirect to CSV file
 
 Notes
 The results of this test can be found in "Stop Stats.xlsx"
 
-
-Order of Likelihood of Stop Codons by GC Content 
+####Order of Likelihood of Stop Codons by GC Content####
 ________________________________________
-Root: brain:~/local_projects/paladin/test-stoplikelihood2
+**Root:** brain:~/local_projects/paladin/test-stoplikelihood2
 
-Description
+**Description**
+
 Via PALADIN variant 1, index all 6 frames of the UniProt DB.  The frame number is used as the first character in each sequence header of each AA sequence, with 0 being the correctly aligned read frame for the protein in question.  The GC content is used as the second filed in the sequence header.  Then the likelihood of stop codons per GC content is reported in a matrix view
 
 Instructions
-1.	Run a PALADIN index using the all 6 frame index variant and testing index protein generation function
-2.	Run ~/repos/paladin/Scripts/stopLikelihoodCountsGC.py file.pro Order
-3.	Redirect to CSV file
+1. Run a PALADIN index using the all 6 frame index variant and testing index protein generation function
+2. Run ~/repos/paladin/Scripts/stopLikelihoodCountsGC.py file.pro Order
+3. Redirect to CSV file
 
 Notes
 The results of this test can be found in "Stop Stats.xlsx"
 
-
-ALL ALIGNMENT TESTS
+####ALL ALIGNMENT TESTS####
 ________________________________________
-Root: brain:~/local_projects/paladin/test-alignXXX
+**Root:** brain:~/local_projects/paladin/test-alignXXX
 
-Description
+**Description**
+
 All alignment tests are run with the same general steps
 
 Instructions
-1.	Run a PALADIN index using the appropriate variant
-2.	Run alignment using the appropriate variant, redirected into SAM file
-3.	Convert SAM to BAM
-4.	Obtain flagstats
-5.	Run "~/repos/paladin/Scripts/listMappedCDS.py file.sam > file.cds" (This takes many hours, script is not optimized yet)
-6.	"cat file.cds | sort | uniq | wc -l"  to see the number of CDS entries corresponding to reads that were successfully mapped
-7.	Repeat for 1-6 for additional seed sizes or different references
+1. Run a PALADIN index using the appropriate variant
+2. Run alignment using the appropriate variant, redirected into SAM file
+3. Convert SAM to BAM
+4. Obtain flagstats
+5. Run "~/repos/paladin/Scripts/listMappedCDS.py file.sam > file.cds"
+6. Run "~/repos/paladin/Scripts/listMappedCDS.py file.sam -r > file.cdsmap"
+7. "cat file.cds | sort | uniq | wc -l"  to see the number of CDS entries corresponding to reads that were successfully mapped.  Other operations can be performed with cdsmap for UniProt mapping info
+8. Repeat for 1-7 for additional seed sizes or different references
 
 Notes
 The results of these tests can be found in "PALADIN Test Stats.xlsx"
 
-1.	Align1 - PALADIN variant 1, MCBS913 metagenome reads, UniProt DB (full and filtered), seed length 9 and 11
-2.	Align2 - PALADIN variant 2, MCBS913 metagenome reads, UniProt DB (full and filtered), seed length 9 and 11
-3.	BWA - BWA, MCBS913 metagenome reads, UniProt DB (full and filtered)
+1. Align1 - PALADIN variant 1, MCBS913 metagenome reads, UniProt DB (full and filtered), seed length 9 and 11
+2. Align2 - PALADIN variant 2, MCBS913 metagenome reads, UniProt DB (full and filtered), seed length 9 and 11
+3. BWA - BWA, MCBS913 metagenome reads, UniProt DB (full and filtered)
