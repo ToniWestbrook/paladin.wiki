@@ -7,6 +7,7 @@
 - [ ] Options refinement (remove BWA options not usable/relevant to PALADIN, ensure argument checking works with new PALADIN related options
 - [ ] Code cleanup
 
+- [X] Create script to generate a mapping between UniProt/RefSeq IDs and CDS entry for mapped reads (for use in GO work) (6/16/15)
 - [X] Create second version of UniProt nucleotide database with the references removed for our 6 MCBS913 species (6/9/15)
 - [X] Fix >2GB indexing issue (inherent to BWA), necessary for UniProt nucleotide testing (6/10/15)
 - [X] Memory leak in sequence header name parsing issue (causing huge amounts of memory to be used)
@@ -19,14 +20,15 @@
 ####Testing and Verification####
 
 - [ ] Run all generated metagenome reads tests again using the filtered UniProt database (IN PROGRESS)
-- [ ] Complete tests on stop codon frequency frame order method of ORF detection hinting
-- [ ] Complete tests on GC content vs wobble position method of ORF detection hinting
 - [ ] After incorporating any hinting functionality from tests above, retest all algorithm variants on the real metagenomic reads (with full UniProt DB)
 - [ ] Run both generated metagenome and real metagenomic reads against UniProt using BWA and Degenerate Novo
 - [ ] Test with 150 sized reads
 - [ ] Verify alignment of mapped reads, develop error measure, look for patterns/recurring issues in misalignment (This is partially done, but needs more examining)
 
-- [X] Complete test of algorithm variant 1 on the generated metagenome reads (9/10/15)
+
+- [X] Complete tests on GC content vs stop codon frequency frame order (6/17/15)
+- [X] Complete tests on stop codon frequency frame order  (6/14/15)
+- [X] Complete test of algorithm variant 1 on the generated metagenome reads (6/10/15)
 - [X] Run stop codon frequency stats (counts, frame order) on UniProt, MCBS913 species, and Acidovorax
 - [X] Test variant 2 and 3 completed with generated metagenome reads
 - [X] Initial test of ORF detection strategies (See initial list [here](https://github.com/twestbrookunh/paladin/wiki/Discussion-Items#060415---to-discuss))
