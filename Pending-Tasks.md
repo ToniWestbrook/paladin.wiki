@@ -26,8 +26,8 @@ ____________
 - [ ] Real metagenomic reads against UniProt using BWA
 - [ ] Real metagenomic reads against UniProt using Novo, plain
 - [ ] Real metagenomic reads against UniProt using Novo, degenerate
-- [ ] After incorporating any hinting functionality from tests above, retest all algorithm variants on the real metagenomic reads (with full UniProt DB)
 - [ ] Test with 150 sized reads
+- [ ] After incorporating any hinting functionality from tests above, retest all algorithm variants on the real metagenomic reads (with full UniProt DB)
 
 __________
 
