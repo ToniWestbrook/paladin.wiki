@@ -91,6 +91,10 @@ Most of the session was spent reviewing statistics from the trial runs of the 10
 
 Next week to discuss results found from the tasks above...
 
+#### 06/11/15 & 06/18/15- Discussed ####
 
+Both sessions consisted of going over the further testing results, including more trial runs and the stop codon order likelihood relationships (to potentially be used to speed up ORF detection).  The 18th session also included a lengthy discussion about Jordan and Louisa's upcoming work on analyzing gene ontology relationships of mapped reads between the known proteins and the reference proteins (i.e. UniProt reference).  Further paladin testing will wait until this analysis is in place, as this will gauge the true effectiveness of the the protein mapping process (all metrics so far are just estimates).  
+
+Additionally, since testing is being put on hold, Toni will take this opportunity to finish some paladin coding tasks.
 
 
