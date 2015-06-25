@@ -1,6 +1,6 @@
 ####Research, Design, Development####
 
-- [ ] Tool for automated/scripted GO analysis of PALADIN results to measure effectiveness
+- [ ] Tool for automated/scripted GO analysis of PALADIN results to measure effectiveness (of identifying functionality, as opposed to taxonomy)
 - [ ] Post-processing functionality (SAM translation, embedding protein info, BAM generation, output options)
 - [ ] Options refinement (remove BWA options not usable/relevant to PALADIN, ensure argument checking works with new PALADIN related options
 - [ ] Code cleanup  
@@ -21,11 +21,11 @@ ____________
 
 ####Testing and Verification####
 - [ ] For all tests, perform accompanying GO analysis (create an individual FINISHED item below for each test complete, remove this item when all tests done)
-- [ ] Generated metagenomic reads against UniProt (Full and Filtered) using Novo, plain
-- [ ] Generated metagenomic reads against UniProt (Full and Filtered) using Novo, degenerate
-- [ ] Real metagenomic reads against UniProt using BWA
-- [ ] Real metagenomic reads against UniProt using Novo, plain
-- [ ] Real metagenomic reads against UniProt using Novo, degenerate
+- [ ] Align: Generated metagenomic reads against UniProt (Full and Filtered) using Novo, plain
+- [ ] Align: Generated metagenomic reads against UniProt (Full and Filtered) using Novo, degenerate
+- [ ] Align: Real metagenomic reads against UniProt using BWA
+- [ ] Align: Real metagenomic reads against UniProt using Novo, plain
+- [ ] Align: Real metagenomic reads against UniProt using Novo, degenerate
 - [ ] Test with 150 sized reads
 - [ ] After incorporating any hinting functionality from tests above, retest all algorithm variants on the real metagenomic reads (with full UniProt DB)
 
