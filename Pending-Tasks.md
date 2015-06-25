@@ -1,6 +1,6 @@
 ####Research, Design, Development####
 
-- [ ] Automated/Scripted GO analysis of PALADIN results to measure effectiveness
+- [ ] Tool for automated/scripted GO analysis of PALADIN results to measure effectiveness
 - [ ] Incorporate ORF detection hinting depending on results obtained below  
 - [ ] Post-processing functionality (SAM translation, embedding protein info, BAM generation, output options)
 - [ ] Options refinement (remove BWA options not usable/relevant to PALADIN, ensure argument checking works with new PALADIN related options
@@ -21,6 +21,7 @@ ____________
 
 
 ####Testing and Verification####
+- [ ] For all tests, perform accompanying GO analysis (create an individual FINISHED item below for each test complete, remove this item when all tests done)
 - [ ] Generated metagenomic reads against UniProt (Full and Filtered) using Novo, plain
 - [ ] Generated metagenomic reads against UniProt (Full and Filtered) using Novo, degenerate
 - [ ] Real metagenomic reads against UniProt using BWA
