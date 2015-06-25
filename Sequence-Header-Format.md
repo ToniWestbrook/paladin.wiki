@@ -4,7 +4,7 @@ PALADIN currently encodes the following information into the sequence headers of
 
 2. When the reference was given as a nucleotide sequence and accompanying annotation (FASTA and GFF), the header for each sequence in the .PRO file will be "<Line # of CDS in GFF>:<frame #>:<original sequence header>".
 
-3. When the reference was given as a nucleotide sequence only (FASTA with only coding sequences, e.g. UniProt NT sequences), the header for each sequence in the .PRO file will be "<Sequence #>:<frame #>:<original sequence header>".
+3. When the reference was given as a nucleotide sequence only (FASTA with only coding sequences, e.g. UniProt NT sequences), the header for each sequence in the .PRO file will be `<Sequence #>:<frame #>:<original sequence header>`.
 
 4. When the reference was given as a protein sequence, the .PRO file will contain the information header only at the top, but will be blank, since the sequence is already in protein format
 
