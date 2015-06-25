@@ -1,11 +1,10 @@
 ####Research, Design, Development####
 
 - [ ] Tool for automated/scripted GO analysis of PALADIN results to measure effectiveness
-- [ ] Incorporate ORF detection hinting depending on results obtained below  
 - [ ] Post-processing functionality (SAM translation, embedding protein info, BAM generation, output options)
 - [ ] Options refinement (remove BWA options not usable/relevant to PALADIN, ensure argument checking works with new PALADIN related options
 - [ ] Code cleanup  
-
+- [ ] Incorporate ORF detection hinting depending on results obtained below
 ____________
 
 - [X] Fix intentional memory leak issue in the getSequenceORF function. (6/21/15)
