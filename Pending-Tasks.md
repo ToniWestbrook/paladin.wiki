@@ -27,6 +27,8 @@ ____________
 - [ ] Test with 150 sized reads
 - [ ] Verify alignment of mapped reads, develop error measure, look for patterns/recurring issues in misalignment (This is partially done, but needs more examining)
 
+__________
+
 - [X] Test specific stop codons frequency ordering vs GC content (similar to test below) to see if specific stops differ from overall pattern (6/24/15)
 - [X] Complete tests on GC content vs stop codon frequency frame order (6/17/15)
 - [X] Complete tests on stop codon frequency frame order  (6/14/15)
