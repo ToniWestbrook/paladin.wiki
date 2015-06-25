@@ -1,4 +1,4 @@
-PALADIN currently encodes the following information into the sequence headers of the generated .PRO files (which subsequently will also appear in the SAM files):
+PALADIN currently encodes the following information into the sequence headers of the generated .PRO files (which subsequently will also appear in the SAM files) - these mostly have all the same info systematically arranged in the same order - the info just has slightly different meaning depending on which algorithm was used:
 
 1. The first line of all reference .PRO files created during the index process will contain a information sequence header containing information about options used during the index process.  Example: "`>NT=x:MF=x:VER=x`" where NT indicates whether the original source was nucleotide (1) or amino acid (0), MF indicates whether the protein file contains all 6 frames per sequence (1) or just the reading frame (0), and VER contains the version of the program.
 
