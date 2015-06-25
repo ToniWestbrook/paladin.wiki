@@ -1,13 +1,14 @@
 ####Research, Design, Development####
 
-- [ ] Incorporate ORF detection hinting depending on results obtained below
-- [ ] For each major algorithm variant that we will use, create a command line argument to select it and set appropriate options.  Part of this will be detection of single vs multi frame protein translation in the reference index during the alignment phase and adjusting functionality accordingly (including for Post-processing, see below)
-- [ ] Fix intentional memory leak issue in the getSequenceORF function.  
+- [ ] Automated/Scripted GO analysis of PALADIN results to measure effectiveness
+- [ ] Incorporate ORF detection hinting depending on results obtained below  
 - [ ] Post-processing functionality (SAM translation, embedding protein info, BAM generation, output options)
 - [ ] Options refinement (remove BWA options not usable/relevant to PALADIN, ensure argument checking works with new PALADIN related options
 - [ ] Code cleanup  
   
 
+- [X] Fix intentional memory leak issue in the getSequenceORF function. (6/21/15)
+- [X] For each major algorithm variant that we will use, create a command line argument to select it and set appropriate options.  Part of this will be detection of single vs multi frame protein translation in the reference index during the alignment phase and adjusting functionality accordingly (including for Post-processing, see below) (6/21/15)
 - [X] Create script to generate a mapping between UniProt/RefSeq IDs and CDS entry for mapped reads (for use in GO work) (6/16/15)
 - [X] Create second version of UniProt nucleotide database with the references removed for our 6 MCBS913 species (6/9/15)
 - [X] Fix >2GB indexing issue (inherent to BWA), necessary for UniProt nucleotide testing (6/10/15)
@@ -20,11 +21,12 @@
 
 ####Testing and Verification####
 - [ ] Run both generated metagenome and real metagenomic reads against UniProt using BWA and Degenerate Novo (IN PROGRESS)
-- [ ] Test specific stop codons frequency ordering vs GC content (similar to test below) to see if specific stops differ from overall pattern
+
 - [ ] After incorporating any hinting functionality from tests above, retest all algorithm variants on the real metagenomic reads (with full UniProt DB)
 - [ ] Test with 150 sized reads
 - [ ] Verify alignment of mapped reads, develop error measure, look for patterns/recurring issues in misalignment (This is partially done, but needs more examining)
 
+- [X] Test specific stop codons frequency ordering vs GC content (similar to test below) to see if specific stops differ from overall pattern (6/24/15)
 - [X] Complete tests on GC content vs stop codon frequency frame order (6/17/15)
 - [X] Complete tests on stop codon frequency frame order  (6/14/15)
 - [X] Run all generated metagenome reads tests again using the filtered UniProt database (6/11/15)
