@@ -139,20 +139,18 @@ ________________________________________
 
 **Description**
 
-All alignment tests are run with the same general steps
+All alignment tests are run using the follow automated pipeline:
 
-Instructions  
-
-1. Run a PALADIN index using the appropriate variant
-2. Run alignment using the appropriate variant, redirected into SAM file
-3. Convert SAM to BAM
-4. Obtain flagstats
-5. Run "~/repos/paladin/Scripts/listMappedCDS.py file.sam > file.cds"
-6. Run "~/repos/paladin/Scripts/listMappedCDS.py file.sam -r > file.cdsmap"
-7. "cat file.cds | sort | uniq | wc -l"  to see the number of CDS entries corresponding to reads that were successfully mapped.  Other operations can be performed with cdsmap for UniProt mapping info
-8. Repeat for 1-7 for additional seed sizes or different references
+1. Run a PALADIN index using the appropriate variant (stderr and runtime are reported in .LOG file)
+2. Run alignment using the appropriate variant, redirected into SAM file (stderr and runtime are reported in .LOG file).  Alignment is recorded to .SAM file.
+3. Convert .SAM to .BAM
+4. Flagstats are saved to .SAMSTAT file
+5. listMappedCDS.py does a lookup of the corresponding GFF CDS entry for each mapped read in the SAM file, and saves this list to a .CDS file
+6. listMappedCDS.py does a lookup of the corresponding GFF CDS entry for each mapped read in the SAM file, and for each corresponding mapping in the UniProt, saves the UniProt and RefSeq IDS to a .CDSMAP file
 
 Notes
+"cat file.cds | sort | uniq | wc -l" can be run to see the number of CDS entries corresponding to reads that were successfully mapped.  Other operations can be performed with cdsmap for UniProt mapping info
+
 The results of these tests can be found in "PALADIN Test Stats.xlsx"  
 
 1. Align1 - PALADIN variant 1, MCBS913 metagenome reads, UniProt DB (full and filtered), seed length 9 and 11
